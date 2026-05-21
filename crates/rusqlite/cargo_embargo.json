@@ -1,7 +1,8 @@
 {
   "features": [
     "modern_sqlite",
-    "trace"
+    "trace",
+    "functions"
   ],
   "product_available": true,
   "run_cargo": false,
